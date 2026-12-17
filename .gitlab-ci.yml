@@ -1,0 +1,15 @@
+stages: [test, deploy]
+
+include:
+  - project: artifact-network/commons/ci-templates
+    ref: v1.1
+    file:
+      - templates/python-lint.yml
+      - templates/secret-detection.yml
+      - templates/mirror-public.yml
+
+tests:
+  stage: test
+  image: ghcr.io/astral-sh/uv:0.5.11-python3.12-bookworm-slim
+  script:
+    - uv run pytest

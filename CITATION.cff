@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "package-name"
+abstract: "One sentence on what this code does."
+version: "0.1.0"
+date-released: "2026-12-17"
+repository-code: "https://gitlab.in2p3.fr/artifact-network/<subgroup>/<repo>"
+authors:
+  - family-names: "<Family name>"
+    given-names: "<Given names>"
+    affiliation: "<Institution>"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
